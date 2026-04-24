@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\\u201CUsuariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIusu\u00E1rios\\Controllers\\\u201CUsuariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DAO\\Usu\u00E1rioDAO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIusu\u00E1rios\\Controllers\\DAO\\Usu\u00E1rioDAO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DAO\\ConnectionFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIusu\u00E1rios\\Controllers\\DAO\\ConnectionFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DTO\\UsuarioDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIusu\u00E1rios\\Controllers\\DTO\\UsuarioDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usu\u00E1rioDAO.cs",
+              "DocumentMoniker": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DAO\\Usu\u00E1rioDAO.cs",
+              "RelativeDocumentMoniker": "APIusu\u00E1rios\\Controllers\\DAO\\Usu\u00E1rioDAO.cs",
+              "ToolTip": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DAO\\Usu\u00E1rioDAO.cs",
+              "RelativeToolTip": "APIusu\u00E1rios\\Controllers\\DAO\\Usu\u00E1rioDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:57:54.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConnectionFactory.cs",
+              "DocumentMoniker": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DAO\\ConnectionFactory.cs",
+              "RelativeDocumentMoniker": "APIusu\u00E1rios\\Controllers\\DAO\\ConnectionFactory.cs",
+              "ToolTip": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DAO\\ConnectionFactory.cs",
+              "RelativeToolTip": "APIusu\u00E1rios\\Controllers\\DAO\\ConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T00:01:12.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u201CUsuariosController.cs",
+              "DocumentMoniker": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\\u201CUsuariosController.cs",
+              "RelativeDocumentMoniker": "APIusu\u00E1rios\\Controllers\\\u201CUsuariosController.cs",
+              "ToolTip": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\\u201CUsuariosController.cs",
+              "RelativeToolTip": "APIusu\u00E1rios\\Controllers\\\u201CUsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:27:55.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "APIusu\u00E1rios\\Controllers\\DTO\\UsuarioDTO.cs",
+              "ToolTip": "D:\\home\\jorge_25356\\Documents\\git\\API-de-usu-rios\\APIusu\u00E1rios\\APIusu\u00E1rios\\Controllers\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "APIusu\u00E1rios\\Controllers\\DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:55:03.281Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
